@@ -1,1 +1,1 @@
-# Cuaderno-de-entreno
+# Cuaderno-de-entreno D+G
