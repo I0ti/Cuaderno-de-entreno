@@ -38,6 +38,7 @@ header p{overflow-wrap:anywhere}
 header .ic{width:44px;height:44px;display:grid;place-items:center;flex:none;margin-top:-4px}
 header .ic svg{width:32px;height:32px}
 #nombre{text-decoration:none;text-align:left;min-height:24px}
+#nombre.con,#nombre2{font-size:1.3em;font-weight:700;line-height:1.2;overflow-wrap:anywhere}
 
 .dos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .tit{font-weight:700;font-size:1.2rem;line-height:1.1;padding:0 14px 3px}
@@ -233,6 +234,16 @@ button.guia{width:100%;min-height:58px;border-radius:calc(14px*var(--r));backgro
 #wlis li em{display:block;width:100%;font-style:italic;font-size:.8rem;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 #doma>header{align-items:center;justify-content:flex-start;gap:8px}#doma>header .ic{margin-left:auto}
 .pie{margin-top:auto;padding-top:14px;text-align:center;font-size:.72rem;line-height:1.4}.pie span{white-space:nowrap}
+/* Ajustes compactos */
+#ajustes header{margin-bottom:6px}#ajustes .tit{margin-top:11px;font-size:1.05rem}#ajustes header+.tit{margin-top:0}#ajustes .panel{padding:4px 12px}#f-nombre{min-height:36px;padding:2px;border-bottom-width:1px}
+#ajustes .op{min-height:38px;font-size:1.05rem}#ajustes .cab{height:30px}#ajustes .pal{padding:4px 5px}#ajustes .pal button{padding:3px 6px 5px}#ajustes .pal button+button{margin-top:2px}#ajustes .pal span{font-size:min(1rem,4.6vw);min-height:22px;margin-bottom:2px}#ajustes .pal i{height:20px;border-radius:calc(5px*var(--r))}
+#ajustes :is(#esq,#fon,#tams){padding:5px}:is(#esq,#fon) button{font-size:min(1rem,4.1vw);min-height:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px 8px}:is(#esq,#fon) i{width:28px;height:18px;flex:none}#ajustes .tams button{min-height:40px;line-height:1}
+/* Guía FEI */
+#fei .wcab{align-items:flex-start;flex-wrap:nowrap}.pira{position:relative;flex:none}.pira svg{display:block;width:100%;height:auto;overflow:visible}.pira path{transition:opacity .25s}.pira text{font-family:var(--f);font-weight:700;font-size:min(1.06rem,18px);text-anchor:middle;dominant-baseline:central}
+.pira div{position:absolute;inset:0;display:grid;grid-template-rows:repeat(6,1fr)}.ffas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 10px}.ffas button{min-height:42px;border-radius:calc(10px*var(--r));background:var(--doma);color:#fff;font-weight:700}.ffas [aria-pressed=true]{background:var(--doma-o)}
+.finf h2{font-size:1.15rem;line-height:1.2;margin-bottom:3px}.finf dl{margin:0}.finf dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid color-mix(in srgb,var(--apoyo) 45%,transparent);padding:7px 0;font-size:.95rem}.finf dl div:last-child{padding-bottom:0}.finf dd{margin:0;font-weight:700;text-align:right}.finf>p+p{margin-top:8px}
+.fdib{display:grid;grid-template-columns:minmax(0,48%) 1fr;gap:11px;align-items:center;margin-bottom:9px}.fdib button{background:#fff;border-radius:calc(9px*var(--r));padding:5px}.fdib path{fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.fdib :is(.td,.tm){stroke:var(--doma-o)}.fdib .tm{stroke-width:1.1;opacity:.75}.fdib .tg{stroke:color-mix(in srgb,var(--doma-o) 48%,#fff);stroke-width:.85}.fdib .tl{stroke:color-mix(in srgb,var(--doma-o) 22%,#fff);stroke-width:1}.fdib .ts{fill:color-mix(in srgb,var(--doma-o) 21%,#fff)}.fdib .tc{fill:color-mix(in srgb,var(--doma-o) 11%,#fff)}.fdib .tb{fill:#fff}
+.fdib svg{display:block;width:100%;height:auto;aspect-ratio:1.18}
 .elee{min-height:2.7em;display:grid;place-content:center;text-align:center;font-size:.86rem;border-top:1px solid color-mix(in srgb,var(--tinta) 30%,transparent);padding-top:5px}
 .wcon{display:contents}
 .cat{background:var(--crema);color:var(--tinta);border-radius:calc(10px*var(--r))}
@@ -282,7 +293,7 @@ dialog .err{font-weight:700;color:#a01515;margin-top:10px}
   <button type="button" class="b g" data-a="abrir" data-v="gym" aria-label="Abrir Gym"><svg viewBox="0 18 107 222" preserveAspectRatio="xMinYMid meet" stroke-width="4.2"><path d="M-4 36H12q5 0 5 5V51M-4 51H36a11.500 11.500 0 0 1 0 23M-4 74H46a11.500 11.500 0 0 1 0 23H-4M17 97V161M-4 161H46a11.500 11.500 0 0 1 0 23H-4M36 184a11.500 11.500 0 0 1 0 23H-4M17 207V217q0 5-5 5H-4"/></svg></button>
   <h1 class="rot g" data-a="abrir" data-v="gym"><svg viewBox="0 0 20 98" role="img" aria-label="Gym"><text transform="translate(-5 49) rotate(90)" textLength="72">GYM</text></svg></h1></div>
  <section class="panel cal" data-c="inicio" aria-label="Calendario de actividad"></section>
-  <p class="pie">Cuaderno de entrenamiento <span>Versión 1.0</span></p>
+  <p class="pie">Cuaderno de entrenamiento <span>Versión 1.1</span></p>
 </main>
 <main class="p" id="ajustes" hidden>
  <header><p>Ajustes de:<br><span id="nombre2"></span></p><button type="button" class="ic" data-a="volver" aria-label="Cerrar ajustes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header>
@@ -340,6 +351,12 @@ dialog .err{font-weight:700;color:#a01515;margin-top:10px}
  <div class="wtabs ab" id="etabs"><button type="button" class="pi" data-a="etipo" data-v="pista">PISTA</button><button type="button" class="pa" data-a="etipo" data-v="paseo">PASEO</button></div>
  <div class="wpan pi" id="epista" hidden></div>
  <div class="wpan pa" id="epaseo" hidden></div>
+</main>
+<main class="p" id="fei" hidden>
+ <header class="wcab"><button type="button" class="atras" data-a="abrir" data-v="doma" aria-label="Volver a Doma"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="currentColor"/><path d="M23 9.500 12.500 19 23 28.500" fill="none" stroke="#fff" stroke-width="3.500"/></svg></button><div class="wder"><h1>Guía FEI</h1><p class="ecab">Escala de entrenamiento</p></div></header>
+ <div class="pira" id="fpir"></div>
+ <div class="ffas" id="ffas" role="group" aria-label="Fases"></div>
+ <section class="caj finf" id="finf" aria-live="polite"></section>
 </main>
 <main class="p" id="borradas" hidden>
  <header><button type="button" class="atras" data-a="abrir" data-v="doma"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="19" fill="currentColor"/><path d="M23 9.500 12.500 19 23 28.500" fill="none" stroke="#fff" stroke-width="3.500"/></svg>Fichas borradas</button><button type="button" class="ic" data-a="volver" aria-label="Menú principal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" aria-hidden="true"><path d="M1 4h22M1 12h22M1 20h22"/></svg></button></header>
@@ -585,7 +602,7 @@ function aplica(){
   r.setProperty('--'+k,'#'+p);r.setProperty('--'+k+'-o','#'+o);r.setProperty('--'+k+'-a','#'+s)}
  r.setProperty('--r',a.esquinas==='rectas'?0:1);r.setProperty('--sobre',texto(PAL.doma[a.doma].a));
  document.body.classList.toggle('puntos',a.fondo==='puntos');
- $('nombre').textContent=a.nombre.trim()||'Añade tu nombre';$('nombre2').textContent=a.nombre.trim();
+ $('nombre').textContent=a.nombre.trim()||'Añade tu nombre';$('nombre').classList.toggle('con',!!a.nombre.trim());$('nombre2').textContent=a.nombre.trim();
 }
 function ajustes(){
  const a=E.ajustes,ck=(x)=>`role="radio" aria-checked="${x}"`;
@@ -596,6 +613,140 @@ function ajustes(){
  $('fon').innerHTML=[['liso','Liso'],['puntos','Puntos']].map(([k,n])=>`<button type="button" ${ck((a.fondo==='puntos')===(k==='puntos'))} data-a="fondo" data-v="${k}"><i${k==='puntos'?' class="pt"':''}></i>${n}</button>`).join('');
  $('tams').innerHTML=TA.map(([n,t],i)=>`<button type="button" ${ck(t===a.tam)} data-a="tam" data-v="${t}" aria-label="${n}" style="font-size:${16+i*5}px">A</button>`).join('');
 }
+/* Guía FEI. G: lo elegido, 'p0'-'p5' un peldaño o 'f0'-'f2' una fase */
+let G=null,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,anima=0,reloj0=0;
+const PEL=[['Ritmo','Regularidad de trancos y tempo constante.'],['Flexibilidad','Ausencia de tensión y dorso elástico.'],['Contacto','Conexión suave y elástica con la embocadura.'],['Impulsión','Transmisión de energía desde los posteriores.'],['Rectitud','Alineación longitudinal e incurvación simétrica.'],['Reunión','Remetimiento de posteriores y tercio anterior ligero.']],
+FAS=[['Comprensión Básica','Desarrolla ritmo, flexibilidad y contacto inicial.','Descontracción y regularidad'],['Poder Motriz','Consolida la impulsión y el equilibrio dinámico.','Propulsión y ligereza'],['Fuerza Tractora','Culmina en la rectitud y reunión.','Carga de peso atrás']];
+function fei(v=G){
+ G=v;const n=v?+v[1]:-1,es=v?.[0],on=i=>!v||(es==='p'?i===n:i>>1===n),w=354,h=282,g=5,a=(h-g*5)/6,x=y=>(w/2*(1-y/h)).toFixed(1),z=x=>(w-x).toFixed(1);
+ $('fpir').innerHTML=`<svg viewBox="0 0 ${w} ${h}" aria-hidden="true">${PEL.map(([m],i)=>{const b=h-i*(a+g),c=b-a;const d=`M${x(c)} ${c.toFixed(1)}H${z(x(c))}L${z(x(b))} ${b.toFixed(1)}H${x(b)}Z`;return`<path d="${d}" fill="#fff"/><path d="${d}" style="fill:color-mix(in srgb,var(--crema) ${[0,11,22,34,64,80][i]}%,var(--doma-o))" opacity="${on(i)?1:.28}"/>`}).join('')}${PEL.map(([m],i)=>`<text x="${w/2}" y="${(h-i*(a+g)-a/2+(i===5?6:0)).toFixed(1)}" fill="${i<4&&on(i)?'#fff':'var(--doma-o)'}">${i+1}. ${m}</text>`).join('')}</svg><div>${PEL.map(([m],i)=>`<button type="button" data-a="peld" data-v="p${i}" aria-pressed="${v==='p'+i}" aria-label="Peldaño ${i+1}, ${m}"></button>`).reverse().join('')}</div>`;
+ $('ffas').innerHTML=FAS.map((_,i)=>`<button type="button" data-a="peld" data-v="f${i}" aria-pressed="${v==='f'+i}">Fase ${i+1}</button>`).join('');
+ const k=es==='p'?n>>1:n,F=FAS[k],fila=(a,b)=>`<div><dt>${a}</dt><dd>${b}</dd></div>`;
+ $('finf').innerHTML=!v?'<p><b>Programa gimnástico de la FEI para el desarrollo físico y mental del caballo.</b></p><p>Estructura sistemática en seis peldaños y tres fases interconectadas para alcanzar la descontracción y la permeabilidad total (Durchlässigkeit).</p><p>Pulsa un peldaño o una fase.</p>'
+  :`<div class="fdib"><button type="button" data-a="fmueve" aria-label="${quieto?'Mover':'Parar'} el dibujo"><svg viewBox="0 0 118 100" id="fsvg" aria-hidden="true"></svg></button><div>${es==='p'?`<h2>${n+1}. ${PEL[n][0]}</h2><p>${PEL[n][1]}</p>`:`<h2>Fase ${n+1}</h2><p><b>${F[0]}</b></p><p>${F[1]}</p>`}</div></div><dl>${es==='p'?fila('Fase '+(k+1),F[0]):fila('Peldaños',PEL[k*2][0]+' y '+PEL[k*2+1][0])}${fila('Enfoque',F[2])}</dl>`;
+ cancelAnimationFrame(anima);if(v){let ult=-99;const paso=t=>{if(vista!=='fei'||!$('fsvg'))return;if(t-ult>15){ult=t;$('fsvg').innerHTML=dibujo(k,quieto?null:t/1000)}if(!quieto)anima=requestAnimationFrame(paso)};paso(performance.now())}
+}
+/* Los tres dibujos de la Guía FEI, calcados de la imagen de Lota (unidades = píxeles de la imagen).
+   Cada trazo: parte que lo mueve, estilo y puntos ("!" = esquina). Estilos: d línea oscura, g línea gris, s sombra, c sombra clara, b blanco, l línea muy clara */
+const dibujo=(()=>{const TRA=[[
+['z','d','7,91.3 122.5,91.3'],
+['F','s','78.8,57 82.5,56 87,60 84.5,65 82,70 80,74.5 79,79 77.7,84! 80,87.5 82,90.7! 75,90.7! 75.3,87.5 72.5,84! 74.5,79 76.3,73 77.3,66'],['F','g','76.3,73.5 80,74.5'],['F','d','75,90.7 82,90.7'],['F','d','78.8,58 77.3,66 76.3,73 74.5,79 72.5,84! 75.3,87 75,90.7'],['F','d','87,60 84.5,65 82,70 80,74.5 78.9,79 77.6,84! 80,87.3 82,90.7'],
+['H','s','40.5,57 46,52 52,54 50.8,60 48,65 46.5,69.5! 50,73.5 55,78.5 57.5,83 58.7,88.5! 55.5,87.5 52.5,85! 53.7,82.7! 52.3,81.8 50,80 45,75 39.5,70! 41,65 41.5,61'],['H','g','43.5,73 46.7,70.5'],
+['H','d','52.3,53 50.8,60 48,65 46.7,70! 50.5,74 55.3,79 57.5,83.5 58.8,88.8! 55.5,87.5 52.5,85! 53.7,82.7! 52.3,81.8 50,80 45,75 39.3,70! 41,65 41.3,61 40.3,58.5'],
+['T','s','30,31 24,31.5 19.5,35 16,41 14.5,48 13.5,55 12,61 9,65.5 6.5,68! 12,67.5 16,65.5 20,61.5 22,56 22.7,49 22.3,43 23,39 25,36 29,34!'],['T','g','16,65.5 12,67.5 7,68.2'],['T','d','30,31 24,31.5 19.5,35 16,41 14.5,48 13.5,55 12,61 9,65.5 6.5,68'],['T','d','29,34 25,36 23,39 22.3,43 22.7,49 22,56 20,61.5 16,65'],
+['B','b','28.5,35 31,31 36,28 41,26.5 45,26.3 50,27.2 56,28.6 63,29.3 69,28.7 73,27.3 78,24.7 82,21 87,16 92,12 97,10 103,9.2 108,9.7 112,10.8! 115,9 118,8! 114.8,13.5! 116.2,18 117.3,24 118,30 118.8,34.5 117.5,37 115,38 112,37 111,35! 109,31 107,28.8 104.8,27.5 103.3,25.500! 100.5,30 98,35 96.3,39.5 96.3,44 95.7,49 94,53! 93.5,57 90,59.5 84,59 75,58 68,57.8 62,57 55,54.5 50,52.5 46,52 40,56 33,58 28.8,53 27.7,48 26.7,43 27,38'],
+['B','c','40,27.8 45.8,29.3 50,33.300 51.7,39.5 50,45.500 45.8,49.800 40,51.2 34.2,49.700 30,45.400 28.400,39.5 30,33.500 34.2,29.300 40,27.8'],['B','g','44,28 48,30.800 51,35 51.7,39.5 50,45.500 45.8,49.800 40,51.2 34.2,49.700 30,45.400 28,41.500'],
+['B','s','48,49.5 50,48.5 55,51 62,53.8 70,54.3 80,52.3 82,57 76,57.5 70,57.7 62,56.7 55,54.6 50,52.6 46,52'],
+['B','s','78.5,24.500 82,21 87,16 92,12 97,10 103,9.2 111,11 104,11.6 99,12 94,13.5 89,16.5 84,20.5'],['B','g','79.5,24.500 84,20.5 89,16.5 94,13.5 99,12 104,11.6 111,11.3'],
+['B','s','104,19 100.5,21 97.5,25 96,30 95.5,35 96,39.500! 98,35 100.5,30 103.2,26 103,22'],['B','g','110.5,12.5 107,16 104,19 100.5,21 97.5,25 96,30 95.5,35 95.7,39'],
+['B','g','78,25.5 83,29.5 87,34 90.5,39 92,44 92.3,48'],['B','g','79.5,26.5 85,29 90,33 93,37 95.5,40'],['B','g','95.5,44 93,46 92.3,48 90.5,51 88,54 85,57.5'],
+['B','g','49,48 54,42 58,37.5 62,34 64,33.3 69,34.5 74,36.5 80,40 85,43.5 90,48.5 94,53'],
+['B','d','28.5,35 31,31 36,28 41,26.5 45,26.3 50,27.2 56,28.6 63,29.3 69,28.7 73,27.3 78,24.7 82,21 87,16 92,12 97,10 103,9.2 108,9.7 112,10.8! 115,9 118,8! 116.5,11 114.8,13.5! 116.2,18 117.3,24 118,30 118.8,34.5 117.5,37 115,38 112,37 111,35! 109,31 107,28.8 104.8,27.5 103.3,25 103,22 104.3,18.3'],
+['B','d','103.3,26 100.5,30 98,35 96.3,39.5 96.3,44 95.7,49 94,53! 93.5,56.500 90,59.200 84,58.800 82,57.300! 75,58 68,57.8 62,57 55,54.5 50,52.5 46,52'],
+['B','d','69.5,20 72,25 74,31 75.5,37 76.3,43 76,50 75,58 73.5,63 72.5,66'],
+['P','b','27,38 26.7,43 27.7,48 28.8,53 28.5,57 26.5,60.5 23,64.5! 22,70 20.8,75 19,80 18.5,83.5! 20.3,86 19.5,90.5! 27.5,90.7! 25.5,87.5 23.3,84! 24,80 25.3,75.5 27,71 29.5,67 34,63 40,58 46,51.7 42,50.5 36,47 30,42'],
+['Q','c','40,27.8 45.8,29.3 50,33.300 51.7,39.5 50,45.500 45.8,49.800 40,51.2 34.2,49.700 30,45.400 28.400,39.5 30,33.500 34.2,29.300 40,27.8'],['Q','g','28,38 30,33.5 34.2,29.3 40,27.8 45.8,29.3 50,33.3 51.7,39.5 50,45.5 45.8,49.8 40,51.2 34.2,49.7 30,45.4 28,41.5'],['Q','g','39.5,40 39,46 37.5,51 35,56'],['P','g','45,51 40,54 34,57 29.5,59.5 28,62 27.3,66'],['P','g','23,65.5 27.5,67.5 24.5,70.5 22,71 22.5,77 22,83'],['P','g','20.3,84.5 23,84'],['P','g','21,88.5 25,88'],['P','d','19.5,90.7 27.5,90.7'],
+['P','d','28.5,34.5 27,38 26.7,43 27.7,48 28.8,53 28.5,57 26.5,60.5 23,64.5! 22,70 20.8,75 19,80 18.5,83.5! 20.3,86 20.3,88 19.5,90.5'],['P','d','50,47 46,51.7 40,58 34,63 29.5,67 27,71 25.3,75.5 24,80 23.3,84! 25.5,87.5 27.5,90.7'],
+['A','b','94,53 99,57 104.5,61 107,66 110,73 112,77.8 113.2,81 114.3,84.5! 110.5,83 107.3,80.5! 108,79.4 108.7,78.2! 106.5,75 104.5,70 102.5,66 99.5,64 92,61.3 84,58.5 86,55 90,53'],['A','g','85,58.5 87,56 92,58 97,60 101.5,61 100.8,64'],['A','g','104,66 106.5,68 106,71 107.5,75'],['A','g','108.7,79.5 112.5,79.3'],
+['A','d','94,53 99,57 104.5,61 107,66 110,73 112,77.8 113.2,81 114.3,84.5! 110.5,83 107.3,80.5! 108,79.4 108.7,78.2! 106.5,75 104.5,70 102.5,66 99.5,64 92,61.3 86,59.5 82.5,57.5! 81,53 79,48']
+],[
+['z','s','11.5,94 12.5,88 15.5,83.5 20,80.5 26,79.300 32,80.500 37,84 40.3,90 41,94!'],['z','g','11.5,93.5 12.5,88 15.5,83.5 20,80.5 26,79.3 32,80.500 37,84.500 40.3,90 41,94'],['z','g','45,72 49,75.5 52.5,80 55,85.5 56.3,90 56.5,94'],['z','d','2.5,94.500 95.5,94.500'],
+['B','l','53,23 57,18 62,15.500 68,12.5'],['B','l','74,3 74,12 74.3,22 74.5,32'],['B','l','75,10.300 80,9.5 87,9.5'],
+['B','g','17.5,70.5 23,69.3 28,67.3 32.5,64.5 35.5,62 38.5,57.5 41,51 42.5,45 44.5,38 47,32 50,27.5 52.5,25.5'],['B','g','36,61.5 33.5,66 31,70 27.5,73.5'],
+['B','s','64,25.5 69.500,27 73.500,31 75,36.5 73.500,42 69.500,46 64,47.5 58.500,46 54.500,42 53,36.5 54.500,31 58.500,27 64,25.500'],['B','g','64,25.5 69.500,27 73.500,31 75,36.5 73.500,42 69.500,46 64,47.5 58.500,46 54.500,42 53,36.5 54.500,31 58.500,27 64,25.500'],
+['P','b','40.5,59! 46,56 51,52! 54,56 54,61! 49,65.5 45,69.5 41,74.5 37.5,80 35,85 34.2,89 35,92 35.7,94! 27,94! 26.3,91.5! 28,90 28.7,87 28.3,82.5 30,79.5 34,75 37.5,69 39.7,64'],['P','s','41,59.5 46,58.5 49,61 49,65 45,69 42,70 40,66'],['P','g','46,58.700 48.700,61 49,65'],['P','g','48.5,61.7 54,60.700'],['P','g','40.500,66 42,70 45.500,69'],
+['B','d','10.5,67 16,64 21,59.5 25,54 28,47 31,40 34.5,33.5 39,28 45,23.3 50,20.5 54,19'],['B','d','62.2,6 61,12 59,19 57,27'],
+['P','g','95.5,24 86,32 76,42 70,47.5 60,56.5 54,61.300'],['P','d','55,60.300 49,65.5 45,69.5 41,74.5 37.5,80 35,85 34.2,89 35,92 35.7,94'],
+['P','g','29,90.200 34,89.5'],['B','d','72.5,45 75.5,43 80,44 87,46.3 95,47.7'],
+['P','d','52.5,25 52,31 51.7,37 52.3,43 52.3,48 51,52! 46,56 40.5,59! 39.7,64 37.5,69 34,75 30,79.5 28.3,82.5 28.7,87 28,90 26.3,91.5! 27,94'],['P','d','60.5,38.5 56,45.5 51,54 45,63.5 40,71 35,79 31.3,84.8! 34.500,85.200']
+],[
+['z','d','5.5,102 89,102'],
+['F','s','39.5,61 43,60 49,63 47,70 45.5,76 44,82 42.5,88 42,93! 45.5,96.5 48.5,101.5! 40,101.5! 40.3,98 36.5,94! 37.5,88 38.7,80 39.3,72'],['F','g','39.5,75.5 42,74.6 45,76'],['F','g','39,81.3 44,81.3'],['F','g','40.5,82 40.5,92'],['F','g','38,93.7 41.7,93'],['F','g','40.5,98.3 45,97'],['F','d','40,101.7 48.5,101.7'],['F','d','39.5,62 39.3,72 38.7,80 37.5,88 36.5,94! 40.3,98 40,101.5'],['F','d','49,64.5 47,70 45.3,77 44,82 42.5,88 42,93! 45.5,96.5 48.5,101.5'],
+['B','b','5.5,27.5 12,28.7 19,29.3 25,29 30,27.5 35,25 38,23.5 42,19 47,14.5 52,10.8 57,8.2 63,6.7 69,6.5 74,7.5 77.5,8.8! 85.3,5.3! 81.7,11.8! 83,17 83.5,24 83.8,31 84.2,37.5! 80,41.5! 77,40.8 75,39 74.5,37! 75.3,35 72.5,30.5 69.5,28 67.500,26! 64,29.5 61.5,34 59.3,39 59.5,45 59,50.5 57,55.5! 57,59 53,62.500 43,63 33,62.8 25,62.5 18,61.3 11,59 5.5,57.3!'],
+['B','s','5.5,51.5 9,46.5 11,51 15,56 20,59 26,59 31,56 34.5,50.5 36.500,50 38.8,61 30,62 20,61.5 10,58.5 5.5,57!'],
+['B','b','22.5,34.4 28.700,36.100 33.200,40.600 34.9,46.8 33.200,53 28.700,57.500 22.5,59.2 16.300,57.500 11.800,53 10.1,46.8 11.800,40.600 16.300,36.100 22.500,34.4'],['B','g','22.5,34.4 28.700,36.100 33.200,40.600 34.9,46.8 33.200,53 28.700,57.500 22.5,59.2 16.300,57.500 11.800,53 10.1,46.8 11.800,40.600 16.300,36.100 22.500,34.4'],['B','g','5.5,30 8.5,33 10.5,37 10.5,41 9,46 7,49.5 5.2,51.5'],
+['B','s','35,29 38,26.5 40.5,26.7 45,30.5 49,35 52.5,40 54.3,46 54.5,51 50,49.5 43,44 36.5,39 34,34'],
+['B','s','39,23.5 42,19 47,14.5 52,10.8 57,8.2 63,6.7 69,6.5 77,9 73,9.3 66,9.2 60,10.8 54,14 49,18 44,22'],['B','g','40,23.5 44,22 49,18 54,14 60,10.8 66,9.2 73,9.3 77,9.5'],
+['B','s','69.5,17 65.5,19 62,23 60,28 59,33.5 59,39.500! 61.5,34 64,29.5 67.5,26 67.7,21'],['B','g','75,13 71,16 65.5,19 62,23 60,28 59,33.5 58.8,39'],
+['B','s','73,30 77.5,28.5 78.5,40.500 75.5,38.5 75.7,35'],['B','g','76.5,9 77,18 78,29 78.7,40.500'],['B','g','71,15.5 76,15.3 80,16.5 83,19'],['B','g','72,29.5 77.5,28'],
+['B','g','42,27.5 48,31 53,35 58.5,40.5'],['B','g','59,45 55.5,49.5 52,54.5 48,59.5 45,63'],['B','m','40,26.5 45,30.5 49,35 52.5,40 54.3,46 54.7,51 54.3,55'],
+['B','d','5.5,27.5 12,28.7 19,29.3 25,29 30,27.5 35,25 38,23.5 42,19 47,14.5 52,10.8 57,8.2 63,6.7 69,6.5 74,7.5 77.5,8.8! 81,7 85.3,5.3! 83.5,9 81.7,11.8! 83,17 83.5,24 83.8,31 84.2,37.5! 82.5,39.5 80,41.5! 77,40.8 75,39 74.5,37! 75.3,35 72.5,30.5 69.5,28 67.7,25 67.7,21 69.3,17.5'],
+['B','d','67.5,26 64,29.5 61.5,34 59.3,39 59.5,45 59,50.5 57,55.5! 57,59 53,62.500 44,63.200! 43,62! 33,62.8 25,62.5 18,61.3 11,59 5.5,57.3'],
+['A','b','54.3,55.2 57,56 63,58.7 69,61.5 70.5,64 71,67 70,72 68.3,80.5! 64,84.5 58,89.3! 57.8,81! 61,80.5 62.5,79.5! 64.7,74 65.8,69 64,65.5! 57,65 50,64.3 44.5,63.5 46,58 50,55.5'],['A','s','66,69.5 69.5,69 68,80!'],['A','g','44.5,58.5 48,60 54,61 60,61.3 66,61.5 68,62'],['A','g','52,61 58,63.5 63,63.3'],['A','g','66,69 70.5,68.5'],['A','g','61.2,81 62.7,84.5'],['A','g','63,80.5 67.5,80.3'],
+['A','d','54.3,55 57,56 63,58.7 69,61.5 70.5,64 71,67 70,72 68.3,80.5! 64,84.5 58,89.3! 57.8,81! 61,80.5 62.5,79.5! 64.7,74 65.8,69 64,65.5! 57,65 50,64.3 43.5,63.8! 41.5,56 39,50.7'],
+['B','d','29,18 31,26 33,35 35,44 37,52 39,59.5 40,64 41,69 42,72.5']
+]];
+const PER=[1.05,2.1,2.2],suave=x=>(x=Math.max(0,Math.min(1,x)),x*x*(3-2*x)),onda=x=>(1-Math.cos(2*Math.PI*x))/2,f1=n=>n.toFixed(2),mez=(a,b,t)=>a+(b-a)*t,RAD=Math.PI/180;
+/* Curva suave por los puntos [x,y,esquina] */
+function curva(P,cer){const n=P.length,lar=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]),en=i=>cer?P[(i+n)%n]:P[Math.max(0,Math.min(n-1,i))];let s='M'+f1(P[0][0])+' '+f1(P[0][1]);
+ for(let i=0;i<(cer?n:n-1);i++){const A=en(i),B=en(i+1),L=lar(A,B),Z=A[2]?A:en(i-1),Y=B[2]?B:en(i+2),a=L/3/(lar(Z,A)+L||1),b=L/3/(lar(B,Y)+L||1);s+='C'+[A[0]+(B[0]-Z[0])*a,A[1]+(B[1]-Z[1])*a,B[0]-(Y[0]-A[0])*b,B[1]-(Y[1]-A[1])*b,B[0],B[1]].map(f1).join(' ')}
+ return s+(cer?'Z':'')}
+const tz=(e,P,cer)=>`<path d="${curva(P,cer)}" class="t${e}"/>`,PTS=[];
+/* Dibujo original; M cambia cada pata por la suya en movimiento y cuerpo(x,y) mueve el resto */
+function traza(k,M,cuerpo){const ya={};PTS[k]??=TRA[k].map(([p,e,s])=>[p,e,s.split(' ').map(x=>[...x.replace('!','').split(',').map(Number),x.endsWith('!')])]);
+ return PTS[k].map(([p,e,P])=>{if(M&&M[p])return ya[p]?'':(ya[p]=1,M[p]);return tz(e,M&&p!=='z'?P.map(q=>[...cuerpo(q[0],q[1],p),q[2]]):P,'sbc'.includes(e))}).join('')}
+/* Valor suave y cíclico que pasa por los pares [momento, valor] */
+function ciclo(K,q){q=(q%1+1)%1;const n=K.length;let i=n-1;while(i>0&&K[i][0]>q)i--;const v=j=>{const b=Math.floor(j/n);return[K[(j%n+n)%n][0]+b,K[(j%n+n)%n][1]]},[a,b,c,d]=[v(i-1),v(i),v(i+1),v(i+2)];if(q<b[0])q+=1;const h=c[0]-b[0],t=(q-b[0])/h,m=(c[1]-a[1])/(c[0]-a[0])*h,o=(d[1]-b[1])/(d[0]-b[0])*h;return(2*t**3-3*t*t+1)*b[1]+(t**3-2*t*t+t)*m+(3*t*t-2*t**3)*c[1]+(t**3-t*t)*o}
+/* Huesos: los ángulos se miden desde la vertical, en grados, positivos hacia delante. Largo y grosor no cambian nunca */
+const va=(p,g,l)=>[p[0]+Math.sin(g*RAD)*l,p[1]+Math.cos(g*RAD)*l],
+ punto=(p,g,s,w)=>[p[0]+Math.sin(g*RAD)*s+Math.cos(g*RAD)*w,p[1]+Math.cos(g*RAD)*s-Math.sin(g*RAD)*w],
+ ang=(a,b)=>Math.atan2(b[1]-a[1],b[0]-a[0]),grado=(a,b)=>Math.atan2(b[0]-a[0],b[1]-a[1])/RAD;
+/* Punto que está a m de A y a n de B; s=1 delante, -1 detrás */
+function codo(A,B,m,n,s){const dx=B[0]-A[0],dy=B[1]-A[1],u=Math.min(Math.hypot(dx,dy),m+n-.01),c=(m*m-n*n+u*u)/(2*u),h=s*Math.sqrt(Math.max(0,m*m-c*c)),g=grado(A,B);return punto(A,g,c,h)}
+/* Contorno de una pata. o: tipo (pos = posterior), S codo o babilla, g=[hueso alto, caña, cuartilla], casco (giro, 0 = plano), l largos, z grosor, ini/fin puntos del cuerpo donde empieza delante y acaba detrás */
+function pata({pos,S,g,casco,l,z=1,ini,fin,gris,luz}){
+ const[a,b,c]=g,K=va(S,a,l[0]),F=va(K,b,l[1]),C=va(F,c,l[2]),cr=Math.cos(casco*RAD),sr=Math.sin(casco*RAD),h=(x,y,e)=>[C[0]+(x*cr-y*sr)*z,C[1]+(x*sr+y*cr)*z,e],
+ /* en el lado que se cierra los puntos se apartan de la articulación, para que la piel no se cruce */
+ dob=pos?suave((-a-42)/22):0,cie=(w,d)=>w*z*Math.tan(Math.min(80,Math.abs(d)/2)*RAD),
+ lado=s=>{const ar=pos?(s>0?[[.3,3.4],[.62,3.1]]:[[mez(.6,.78,dob),mez(4.9,3.6,dob)],[mez(.78,.86,dob),mez(3.8,3.3,dob)]]):(s>0?[[.52,3.9],[.78,3.1]]:[[.45,3.7],[.75,2.9]]),wk=pos?2.9:2.9,dk=b-a,df=c-b,ck=dk*s>0?cie(wk,dk):0,cf=df*s>0?cie(2.4,df):0,P=[];
+  for(const[f,w]of ar)P.push(punto(S,a,Math.min(f*l[0],l[0]-ck-1.2),s*w*z));
+  const nudo=(J,g1,g2,w,c)=>{const m=(g1+g2)/2,d=Math.cos((g2-g1)/2*RAD);return punto(J,m,0,s*w*z/(c?Math.max(.62,d):1))};
+  if(pos&&s<0)P.push([...punto(K,b,-1.6*z,-3.1*z),1]);else P.push(nudo(K,a,b,wk,ck));
+  P.push(punto(K,b,Math.max(.32*l[1],ck+1.2),s*2.35*z),punto(K,b,Math.min(.74*l[1],l[1]-cf-1),s*2.25*z));
+  P.push(s>0?nudo(F,b,c,2.45,cf):nudo(F,b,c,2.75,cf));return P},
+ D=lado(1),T=lado(-1),del=[...ini,...D,h(2.35,0),h(4,3.4,1)],det=[h(-3,3.4,1),h(-2.35,0),...T.reverse(),...fin],lin=(e,...P)=>tz(e,P);
+ return tz(gris?'s':'b',[...del,...det],1)+(luz?tz('s',[punto(K,b,1.5,2.3*z),punto(K,b,1.5,-.9*z),punto(K,b,.85*l[1],.7*z)].map(q=>[...q,1]),1):'')
+ +lin('g',punto(K,(a+b)/2,pos?2:0,-2.8*z),punto(K,(a+b)/2,pos?2.4:.7,0),punto(K,(a+b)/2,pos?2:0,2.8*z))
+ +lin('g',punto(K,b,.2*l[1],-.7*z),punto(K,b,.55*l[1],-.9*z),punto(K,b,.88*l[1],-.6*z))
+ +lin('g',punto(F,(b+c)/2,0,-2.5*z),punto(F,(b+c)/2,0,2.3*z))+lin('g',h(-2.3,.1),h(2.3,.1))
+ +(gris?'':pos?lin('g',punto(S,a,.2*l[0],-.5*z),punto(S,a,.55*l[0],-.9*z),punto(S,a,.88*l[0],.6*z)):lin('g',punto(S,a,.12*l[0],1.2*z),punto(S,a,.45*l[0],1.1*z),punto(S,a,.8*l[0],.5*z))+lin('g',punto(S,a,.25*l[0],-1.4*z),punto(S,a,.7*l[0],-.9*z)))
+ +tz('d',del)+tz('d',[del[del.length-1],...det])}
+function dibujo(k,t){
+ const caja=['translate(-4.500 1.500)','translate(12 .5)','translate(13 -4)'][k],fuera=s=>`<g transform="${caja}">${s}</g>`;
+ if(t==null)return fuera(traza(k,null));
+ const giro=(x,y,cx,cy,g)=>{const c=Math.cos(g),s=Math.sin(g);return[cx+(x-cx)*c-(y-cy)*s,cy+(x-cx)*s+(y-cy)*c]};
+ if(k===0){/* Trote: las patas se mueven en diagonal, dos a dos. Cada una pisa el 42 % del tranco y entre diagonal y diagonal el caballo queda un instante en el aire */
+  const c=t/PER[0]%1,AP=.42,SU=87.9,PA=23,y0=1.3*Math.cos(4*Math.PI*(c-.21)),
+  cuerpo=(x,y,p)=>{let q=[x,y];if(x>78&&p==='B'&&y<50)q=giro(x,y,84,34,.018*Math.sin(4*Math.PI*c+.6)*suave((x-78)/20)*suave((52-y)/12));if(p==='T'){const w=Math.max(0,(y-31)/37);q=[x+w*w*3.5*Math.sin(2*Math.PI*(c-.18))-w*1.5,y-w*Math.abs(Math.sin(2*Math.PI*c))]}return[q[0],q[1]+y0]},
+  piso=(q,x)=>[x+PA*(.5-q/AP),SU],bote=q=>1.3*Math.cos(4*Math.PI*(q-.21)),
+  mano=(q,dx,gris)=>{q=(q%1+1)%1;const l=[15.9,11.9,4.6],hom=q=>[88+dx+ciclo([[0,3.2],[.21,.2],[AP,-3],[.6,-1],[.8,4.2]],q),57+bote(q)],
+   apo=q=>{const E=hom(q),C=piso(q,87.5+dx),F=codo(E,C,l[0]+l[1]-.05,l[2],-1),r=grado(E,F);return[r+1,r-1.3,grado(F,C)]};
+   let g,cas=0;if(q<=AP)g=apo(q);else{const A=[0,.07,.14,.21,.28,.35,.42].map(u=>[u,apo(u)]),W=[[.5,-10,-46,-66],[.58,14,-52,-84],[.67,38,-32,-64],[.77,49,6,-18],[.87,40,32,20],[.95,27,25,33]];g=[0,1,2].map(i=>ciclo([...A.map(([u,v])=>[u,v[i]]),...W.map(w=>[w[0],w[i+1]])],q));cas=ciclo([[0,0],[.2,0],[AP,0],[.5,50],[.58,74],[.67,64],[.77,34],[.87,8],[.95,0]],q)}
+   const S=hom(q);return pata({S,g,casco:cas,l,gris,ini:[[94+dx,53+y0]],fin:gris?[[82+dx,57+y0],[84+dx,52+y0]]:[[82.5,57.5+y0],[81,53+y0],[79,48+y0]]})},
+  pie=(q,dx,gris)=>{q=(q%1+1)%1;const l=[18.4,17.4,4.6],bab=q=>[ciclo([[0,44.5],[.21,41.5],[AP,38],[.58,41],[.75,46.5],[.9,46.5]],q)+dx,53.5+bote(q)-ciclo([[0,.6],[.21,0],[AP,0],[.62,2.4],[.8,1.6]],q)],
+   cu=q=>ciclo([[0,38],[.1,55],[.21,62],[.32,48],[AP,22]],q),men=q=>{const C=piso(q,34+dx);return va(C,cu(q)+180,l[2])};
+   let c1,F,cas=0;if(q<=AP){c1=ciclo([[0,38],[.1,55],[.21,62],[.32,48],[AP,22],[.5,-45],[.6,-72],[.72,-40],[.85,18],[.94,36]],q);F=va(piso(q,34+dx),c1+180,l[2])}else{
+    c1=ciclo([[0,38],[.1,55],[.21,62],[.32,48],[AP,22],[.5,-45],[.6,-72],[.72,-40],[.85,18],[.94,36]],q);
+    const A=[0,.1,.21,.32,AP].map(u=>[u,va(piso(u,34+dx),ciclo([[0,38],[.1,55],[.21,62],[.32,48],[AP,22]],u)+180,l[2])]),W=[[.5,20.5,80.2],[.6,26.5,77.6],[.72,39,77.3],[.85,49.3,80.2],[.94,47,82.6]];F=[0,1].map(i=>ciclo([...A.map(([u,v])=>[u,v[i]]),...W.map(w=>[w[0],w[i+1]+(i?0:dx)])],q));
+    cas=ciclo([[0,0],[.2,0],[AP,0],[.5,50],[.6,72],[.72,55],[.85,12],[.94,0]],q)}
+   const S=bab(q),K=codo(S,F,l[0],l[1],-1),sb=suave((-grado(S,K)-42)/22),m=(S[0]-dx-42)*.35;return pata({pos:1,S,g:[grado(S,K),grado(K,F),c1],casco:cas,l,gris,ini:gris?[[52,51+y0]]:[[50,47+y0],[47.5+m*.6,51+y0]],fin:gris?[[41+dx,52+y0]]:[[28.8+m-1.2*sb,52+y0-1.5*sb],[27.4+m*.6-.4*sb,47+y0],[26.7,43+y0],[27,38+y0],[28.5,34.5+y0]]})};
+  return fuera(traza(0,{P:pie(c,0),F:mano(c,-3,1),H:pie(c+.5,3,1),A:mano(c+.5,0)},cuerpo))}
+ if(k===1){/* Empuje: el posterior carga, se flexiona y se estira hasta la postura del dibujo original */
+  const c=t/PER[1]%1,e=Math.max(0,ciclo([[0,0],[.3,1],[.42,.96],[.7,0],[.85,0]],c)),gi=-.04*e,cu=(x,y)=>{const q=giro(x,y,64,37,gi);return[q[0]-3*e,q[1]+3.6*e]},
+  /* dos huesos rígidos, del muslo al corvejón y del corvejón al menudillo; el casco no se mueve del suelo */
+  S0=[56,47],K0=[46.5,60],F0=[31.8,85.5],l=(a,b)=>Math.hypot(b[0]-a[0],b[1]-a[1]),S=cu(...S0),K=codo(S,F0,l(S0,K0),l(K0,F0),-1),ga=(ang(S,K)-ang(S0,K0)),gb=(ang(K,F0)-ang(K0,F0)),
+  mz=(a,b,w)=>[mez(a[0],b[0],w),mez(a[1],b[1],w)],
+  cuerpo=(x,y,p)=>{if(p!=='P'&&!(p==='B'&&x<45&&y>45))return cu(x,y);if(p==='B')return mz(cu(x,y),[x,y],.5*suave((y-45)/25));
+   const A=giro(x+S[0]-S0[0],y+S[1]-S0[1],S[0],S[1],ga),B=giro(x,y,F0[0],F0[1],gb),d=((x-K0[0])*(F0[0]-K0[0])+(y-K0[1])*(F0[1]-K0[1]))/l(K0,F0);
+   return mz(mz(mz(cu(x,y),A,suave((y-44)/10)),B,suave((d+3)/6)),[x,y],suave((d-l(K0,F0)+2.5)/5))};
+  return fuera(traza(1,{},cuerpo))}
+ /* Reunión: los anteriores se elevan por turnos y el tercio anterior se aligera */
+ const c=t/PER[2]%1,al=q=>Math.max(0,Math.min(1,ciclo([[0,0],[.12,.5],[.24,1],[.32,1],[.44,.45],[.54,0],[.77,0]],q))),a=al(c),b=al(c+.5),m=Math.max(a,b),
+ cuerpo=(x,y)=>{const q=giro(x,y,5,60,-.012*m);return giro(q[0],q[1],46,34,.025*m*suave((x-38)/26)*suave((60-y)/14))},
+ mano=(s,q,x,gris)=>{const l=[17.4,14.6,5.4],E=cuerpo(x,61),C=[x-1.2,97.9],F=codo(E,C,l[0]+l[1]-.05,l[2],-1),r=grado(E,F),u=suave(s),d=Math.sin(Math.PI*s);
+  return pata({S:E,g:[mez(r+1,76,u),mez(r-1,-6,u)-22*d,mez(grado(F,C),-34,suave(s*1.6))-14*d],casco:64*suave(s*1.6)+12*d,l,z:1.06,gris,luz:!gris,ini:gris?[cuerpo(x+6,57)]:[cuerpo(54.3,55)],fin:gris?[cuerpo(x-4,61)]:[cuerpo(42.8,62.5),cuerpo(41.5,56),cuerpo(39,50.7)]})};
+ return fuera(traza(2,{A:mano(a,c,47.5),F:mano(b,c+.5,44,1)},cuerpo))}
+return dibujo})();
 /* Notas del entreno y su dictado. V = sesión de voz en curso; termina con callaVoz(). El texto se añade al que ya hubiera */
 let V=null,dicta=null;
 const TECLADO='Toca la nota y usa el micrófono del teclado del móvil: también escribe lo que dices.';
@@ -625,9 +776,10 @@ function voz(){
 function ve(v){
  callaVoz();avisaVoz('');
  if((v==='caballo'||v==='entreno'||v==='estad')&&!cab(H))v='doma';if(v==='entreno'&&W?.de!==H)W=nuevoW();for(const d of document.querySelectorAll('dialog[open]'))d.close();
- vista=v;cierra();for(const k of['inicio','ajustes','doma','ficha','caballo','entreno','estad','borradas','pend'])$(k).hidden=k!==v;
+ vista=v;cierra();for(const k of['inicio','ajustes','doma','ficha','caballo','entreno','estad','fei','borradas','pend'])$(k).hidden=k!==v;
  aplica();if(v==='inicio')calendario();if(v==='doma')doma();if(v==='ficha')ficha();if(v==='caballo')caballo();if(v==='borradas')borradas();if(v==='entreno')entreno();if(v==='estad')estad();
  if(v==='ajustes'){$('f-nombre').value=E.ajustes.nombre;ajustes()}
+ if(v==='fei')fei();
  if(v==='pend'){$('pt').textContent={gym:'GYM',guia:'GUÍA FEI',tecnica:'FICHA TÉCNICA',entreno:'REGISTRAR ENTRENAMIENTO',estad:'ESTADÍSTICAS Y PROGRESO'}[cual];$('pend').className='p '+cual;$('pc').className='b'+(cual==='gym'?' g':'');$('cgym').hidden=cual!=='gym';if(cual==='gym')calendario()}
  scrollTo(0,0);
 }
@@ -653,7 +805,7 @@ function pon(s,v){if(v.doma||v.gym)E.dias[s]=v;else delete E.dias[s]}
 const copia=()=>JSON.parse(JSON.stringify(E)),repon=x=>()=>{E=x;guarda();ve(vista==='ficha'?'doma':vista)};
 const cambia=(k,v)=>{E.ajustes[k]=v;guarda();aplica();ajustes();document.querySelector(`#ajustes [data-a="${k}"][data-v="${v}"]`)?.focus({preventScroll:true})};
 const foco=(a,v)=>document.querySelector(`#epaseo [data-a=${a}][data-v="${v}"]`)?.focus({preventScroll:true});
-const A={ajustes(){ve('ajustes')},volver(){ve(vista!=='pend'||cual==='gym'?'inicio':cual==='guia'?'doma':'caballo')},abrir(v){if(v==='doma')return ve('doma');if(v==='entreno'){if(W?.id||!(W?.h||W?.m||W?.km||W?.ejs?.length))W=null;return ve('entreno')}if(v==='estad'){S={...S,de:'',desde:''};return ve('estad')}cual=v;ve('pend')},
+const A={ajustes(){ve('ajustes')},volver(){ve(vista!=='pend'||cual==='gym'?'inicio':cual==='guia'?'doma':'caballo')},abrir(v){if(v==='doma')return ve('doma');if(v==='entreno'){if(W?.id||!(W?.h||W?.m||W?.km||W?.ejs?.length))W=null;return ve('entreno')}if(v==='estad'){S={...S,de:'',desde:''};return ve('estad')}if(v==='guia'){G=null;return ve('fei')}cual=v;ve('pend')},peld(v){fei(G===v?null:v)},fmueve(){quieto=!quieto;fei(G)},
  evo(v){S.ej=v;S.pt=null;evo();$('devo').showModal();$('devo').scrollTop=0},evpt(v){S.pt=S.pt===+v?null:+v;evo();document.querySelector(`#evd [data-v="${v}"]`)?.focus({preventScroll:true})},cierraevo(){$('devo').close()},verestad(){S={...S,de:'',tipo:W.tipo||'paseo',desde:'entreno'};ve('estad')},esale(){ve(S.desde||'caballo')},
  etipo(v){S.tipo=v;S.sel='';const k=periodo(S.off).k;if(!(v==='pista'?pistas():paseos()).some(x=>x.fecha.startsWith(k)))alUltimo();estad()},eper(v){S={...S,per:v,off:0,sel:'',de:''};estad();foco('eper',v)},emueve(v){S.off=Math.min(0,S.off+Number(v));S.sel='';estad();foco('emueve',v)},ebar(v){S.sel=S.sel===v?'':v;estad();foco('ebar',v)},
  mes(v){cierra();const K=cuyo();desfase[K]=Math.min(0,desfase[K]+Number(v));calendario()},
@@ -715,7 +867,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
 document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]'))return;if(vista==='entreno'&&W?.nota&&e.key==='Escape'){const i=W.nota;W.nota='';pintaPista();return focoW('wnota',i)}
  if(!$('wcal').hidden&&e.key==='Escape'){wabre(false);return wbot().focus()}
  if(!$('clista').hidden){const l=[...$('clista').querySelectorAll('button')],i=l.indexOf(document.activeElement),k={ArrowDown:1,ArrowUp:-1}[e.key];if(k){e.preventDefault();l[(i+k+l.length)%l.length].focus()}if(e.key==='Escape'){lista(false);$('celige').focus()}return}
- if(e.key==='Escape')return sel?cierra(true):vista==='ficha'?A.cierraf():vista==='estad'?A.esale():vista==='entreno'?ve('caballo'):vista==='caballo'||vista==='borradas'?ve('doma'):vista!=='inicio'&&A.volver();
+ if(e.key==='Escape')return sel?cierra(true):vista==='ficha'?A.cierraf():vista==='estad'?A.esale():vista==='entreno'?ve('caballo'):vista==='caballo'||vista==='borradas'||vista==='fei'?ve('doma'):vista!=='inicio'&&A.volver();
  if(sel&&/^Arrow(Up|Down)$/.test(e.key)){e.preventDefault();const l=[...menu().querySelectorAll('button:not(:disabled)')],i=l.indexOf(document.activeElement);l[(i+(e.key==='ArrowDown'?1:-1)+l.length)%l.length].focus()}});
 $('f-nombre').addEventListener('input',e=>{E.ajustes.nombre=e.target.value;guarda();aplica()});
 /* Otra ventana de la app ha guardado cambios */
